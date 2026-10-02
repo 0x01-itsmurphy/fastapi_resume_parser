@@ -18,6 +18,8 @@ from app.api.routes import health, resumes
 from app.core.config import settings
 from app.core.logging import get_logger, setup_logging
 
+import utils.transport
+import utils.session
 # Setup logging
 setup_logging()
 logger = get_logger(__name__)
